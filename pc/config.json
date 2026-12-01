@@ -1,0 +1,25 @@
+{
+  "game_exe": "nikke.exe",
+  "model": "assets/ab_hard_ref.onnx",
+  "fps": 60,
+  "frame_step": 2,
+  "connection": "usb",
+  "wifi_host": "",
+  "decoder": {
+    "high": 0.6,
+    "low": 0.5,
+    "min_hold": 1
+  },
+  "bridge": {
+    "port": 9999,
+    "hz": 150.0
+  },
+  "episode": {
+    "auto_restart": true,
+    "end_seconds": 2.5,
+    "restart_max_tries": 3,
+    "restart_retry_gap": 6.0,
+    "esc_fallback": true
+  },
+  "minimize_to_tray": true
+}

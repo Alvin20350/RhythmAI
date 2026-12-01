@@ -1,0 +1,29 @@
+# 构建产物
+pc/build/
+pc/dist/
+pc/*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Android 构建
+android/build/
+android/*.apk
+android/*.keystore
+android/bin/
+android/obj/
+
+# 本地配置（可能含个人路径）
+pc/config.local.json
+
+# 日志
+*.log
+logs/
+
+# 系统
+.DS_Store
+Thumbs.db

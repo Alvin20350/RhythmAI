@@ -1,0 +1,8 @@
+# RhythmAI 运行依赖
+# 安装：pip install -r requirements.txt
+
+numpy>=1.23
+opencv-python>=4.8
+onnxruntime>=1.16
+dxcam>=0.0.5        # Windows 专用，DirectX 桌面复制（最低延迟，约 1.4ms）
+mss>=9.0            # dxcam 不可用时的回退方案
